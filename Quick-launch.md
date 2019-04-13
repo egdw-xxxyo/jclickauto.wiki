@@ -16,4 +16,4 @@ public class Main {
     }
 }
 ```
-Id you did everything wrint you'll you cursor moving
+Id you do everything right you'll see you cursor moving to the right bottom corner
