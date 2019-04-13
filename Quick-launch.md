@@ -16,4 +16,6 @@ public class Main {
     }
 }
 ```
-Id you do everything right you'll see you cursor moving to the right bottom corner
+Id you do everything right you'll see your cursor moving to the right bottom corner
+
+To run any code examples in wiki you need to copy it to the **script** variable and execute it
